@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D printani medicinski proizvodi po mjeri | Permedis</title>
+<meta name="description" content="Permedis izrađuje medicinske proizvode po mjeri pacijenta 3D printom: skeniranje, modeliranje i biokompatibilan ispis za klinike u Hrvatskoj i Europi. Zatražite ponudu.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://permedis.com/">
+<link rel="alternate" hreflang="hr" href="https://permedis.com/">
+<link rel="alternate" hreflang="en" href="https://permedis.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://permedis.com/">
+<link rel="icon" type="image/png" href="./assets/img/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Permedis">
+<meta property="og:locale" content="hr_HR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="3D printani medicinski proizvodi po mjeri | Permedis">
+<meta property="og:description" content="Permedis izrađuje medicinske proizvode po mjeri pacijenta 3D printom: skeniranje, modeliranje i biokompatibilan ispis za klinike u Hrvatskoj i Europi. Zatražite ponudu.">
+<meta property="og:url" content="https://permedis.com/">
+<meta property="og:image" content="https://permedis.com/assets/img/about-hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="3D printani medicinski proizvodi po mjeri | Permedis">
+<meta name="twitter:description" content="Permedis izrađuje medicinske proizvode po mjeri pacijenta 3D printom: skeniranje, modeliranje i biokompatibilan ispis za klinike u Hrvatskoj i Europi. Zatražite ponudu.">
+<meta name="twitter:image" content="https://permedis.com/assets/img/about-hero.jpg">
+<link rel="preload" as="image" href="./assets/img/hero-print.jpeg" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: #FFFFFF; color: #101418; font-family: "Instrument Sans", Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: #1A00A0; text-decoration: none; }
+  a:hover { color: #12006F; }
+  p { text-wrap: pretty; }
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  .marquee-track { animation: marquee 60s linear infinite; will-change: transform; }
+  .marquee-mask:hover .marquee-track { animation-play-state: paused; }
+  @media (max-width: 768px) {
+    h1 + p, h2 + p, h3 + p, h4 + p { margin-top: 16px !important; }
+    h1:has(+ p), h2:has(+ p), h3:has(+ p), h4:has(+ p) { margin-bottom: 0 !important; }
+    .grid2:not([style*="gap: 0"]) { row-gap: 16px !important; }
+    .grid2:not([style*="gap: 0"]) > p { margin-top: 0 !important; }
+    .grid2:not([style*="gap: 0"]) > div { padding-top: 0 !important; padding-bottom: 0 !important; }
+    #problem .grid2:not([style*="gap: 0"]) > div { padding-top: 0 !important; padding-bottom: 0 !important; }
+    [style*="flex-direction: column"][style*="gap: 16px"] > p { margin-top: 0 !important; }
+    header > div { padding-left: 24px !important; padding-right: 24px !important; }
+    .grid2 { grid-template-columns: 1fr !important; }
+    .hero-grid { grid-template-columns: 1fr !important; gap: 40px !important; }
+    .hero-media { aspect-ratio: 1000 / 900 !important; }
+    .hero-cta { flex-direction: column !important; align-items: stretch !important; }
+    .grid4 { grid-template-columns: 1fr !important; }
+    .hero-h1 { font-size: 44px !important; }
+    .sec { padding: 48px 24px !important; }
+    .navlinks { display: none !important; } .nav-cta { display: none !important; }
+    div:has(> .mbtn) { flex-direction: column !important; align-items: stretch !important; }
+    .mbtn { width: 100% !important; justify-content: center !important; text-align: center !important; } .nav-menu { display: inline-block !important; } .footer-grid { grid-template-columns: 1fr !important; }
+    .row-swap { flex-direction: column !important; }
+    #solution h2 { white-space: normal !important; font-size: 34px !important; }
+    #problem h2, #proces h2, #kontakt h2 { font-size: 32px !important; }
+    #problem .grid2 > div { padding: 24px 0 !important; border-left: none !important; }
+    #proces .grid2 { gap: 12px !important; }
+    #usluge h2, #zasto h2 { font-size: 32px !important; }
+    .testi-quote { font-size: 24px !important; line-height: 1.4 !important; }
+  }
+  .nav-dd-menu { display: none; position: absolute; top: 100%; left: 0; padding-top: 14px; z-index: 40; }
+  .nav-dd:hover .nav-dd-menu { display: block; }
+  .navlinks a { white-space: nowrap; }
+  .reveal { opacity: 0; transform: translateY(28px); transition: opacity .8s cubic-bezier(.16,1,.3,1), transform .8s cubic-bezier(.16,1,.3,1); }
+  .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce){ .reveal, .reveal.in { opacity: 1 !important; transform: none !important; transition: none !important; } }
+  .nav-menu { position: static; display: none; }
+  .nav-menu summary { list-style: none; cursor: pointer; }
+  .nav-menu summary::-webkit-details-marker { display: none; }
+  .nav-menu summary::marker { content: ""; }
+  .hb { width: 44px; height: 44px; display: inline-flex; flex-direction: column; justify-content: center; align-items: center; gap: 6px; }
+  .hb span { display: block; width: 26px; height: 2px; background: #101418; border-radius: 2px; transition: transform .3s cubic-bezier(.16,1,.3,1), opacity .2s ease; }
+  .nav-menu[open] .hb span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+  .nav-menu[open] .hb span:nth-child(2) { opacity: 0; }
+  .nav-menu[open] .hb span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+  .menu-panel { position: absolute; left: 0; right: 0; top: 100%; background: #FFFFFF; border-bottom: 1px solid #E4E2DE; box-shadow: 0 24px 48px rgba(16,20,24,0.12); }
+  .nav-menu[open] .menu-panel { animation: menuIn .34s cubic-bezier(.16,1,.3,1); }
+  @keyframes menuIn { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: none; } }
+  .menu-inner { max-width: 1200px; margin: 0 auto; padding: 16px 24px 28px; display: flex; flex-direction: column; }
+  .menu-inner > a { color: #101418; font-size: 20px; padding: 12px 0; }
+  .menu-inner > a:hover { color: #1A00A0; }
+
+  a{transition:color .15s ease;}
+  .navlinks a:hover{color:#1A00A0;}
+  .menu-inner>a:hover{color:#1A00A0;}
+  .nav-dd-menu a:hover{background:#F3F1EC;color:#1A00A0;}
+  .nav-cta:hover{background:#12006F !important;}
+  .mbtn:hover{background:#12006F !important;}
+  input:focus,select:focus,textarea:focus{border-color:#1A00A0 !important;outline:none;}
+  @media (min-width: 769px) and (max-width: 980px) { .navlinks, .nav-cta { display: none !important; } .nav-menu { display: inline-block !important; } header > div { grid-template-columns: 1fr auto !important; } }
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"ProfessionalService","@id":"https://permedis.com/#org","name":"Permedis","legalName":"PERMEDIS d.o.o.","url":"https://permedis.com/","logo":"https://permedis.com/assets/img/logo.png","image":"https://permedis.com/assets/img/about-hero.jpg","description":"Personalizirani 3D printani medicinski proizvodi po mjeri pacijenta — 3D skeniranje, modeliranje i biokompatibilan ispis.","email":"info@permedis.com","areaServed":["Hrvatska","Balkan","Europa"],"founder":{"@id":"https://permedis.com/#stjepan"},"sameAs":["https://www.instagram.com/thepermedis/","https://www.linkedin.com/company/permedis/"]},
+{"@type":"Person","@id":"https://permedis.com/#stjepan","name":"Stjepan Vranjković","jobTitle":"Founder & CEO","worksFor":{"@id":"https://permedis.com/#org"}}
+]}
+</script>
+<link rel="stylesheet" href="./assets/blog.css">
+<script src="./assets/js/blog.js" defer></script>
+</head>
+<body>
+<div style="width: 100%; overflow-x: hidden; padding-top: 81px;">
+
+  <header style="position: fixed; top: 0; left: 0; right: 0; z-index: 40; background: rgba(255,255,255,0.96); border-bottom: 1px solid #E4E2DE;">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 20px 24px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 24px;">
+      <a href="./#top" style="justify-self: start; display: inline-flex; align-items: center;">
+        <img width="2554" height="646" loading="lazy" decoding="async" src="./assets/img/logo.png" alt="PERMEDIS — personalised medical solutions" style="display: block; height: 40px; width: auto;">
+      </a>
+      <nav class="navlinks" style="justify-self: center; display: flex; align-items: center; gap: 28px; font-size: 16px;">
+        <a href="./#top" style="color: #1A00A0; font-weight: 600;">Početna</a>
+        <div class="nav-dd" style="position: relative;">
+          <a href="./mehanicki-mjerni-uredaj/" style="color: #101418; display: inline-flex; align-items: center; gap: 6px;">Prototipi<svg width="10" height="6" viewBox="0 0 10 6" fill="none" style="margin-top:1px;"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"./></svg></a>
+          <div class="nav-dd-menu">
+            <div style="background: #FFFFFF; border: 1px solid #E4E2DE; border-radius: 12px; box-shadow: 0 18px 40px rgba(16,20,24,0.12); padding: 8px; min-width: 240px; display: flex; flex-direction: column;">
+              <a href="./mehanicki-mjerni-uredaj/" style="color: #101418; padding: 12px 14px; border-radius: 8px;">Mehanički mjerni uređaj</a>
+              <a href="./3d-printani-pesar/" style="color: #101418; padding: 12px 14px; border-radius: 8px;">3D-printani pesar</a>
+            </div>
+          </div>
+        </div>
+        <a href="./usluge/" style="color: #101418;">Usluge</a>
+        <a href="./o-nama/" style="color: #101418;">O nama</a>
+        <a href="./faq/" style="color: #101418;">Česta pitanja</a>
+        <a href="./blog/" style="color: #101418;">Blog</a>
+      </nav>
+      <div style="justify-self: end; display: flex; align-items: center; gap: 18px;">
+        <div style="display: flex; align-items: center; gap: 8px; font-size: 14px;">
+          <a href="./" style="color: #101418; font-weight: 600;">HR</a>
+          <span style="color: #6C6F73;">/</span>
+          <a href="./en/" style="color: #6C6F73;">EN</a>
+        </div>
+        <a class="nav-cta" href="./kontakt/" style="padding: 12px 22px; background: #1A00A0; color: #FFFFFF; border-radius: 8px; font-weight: 600; font-size: 16px;">Kontakt</a>
+        <details class="nav-menu">
+          <summary class="hb" aria-label="Izbornik"><span></span><span></span><span></span></summary>
+          <div class="menu-panel">
+            <nav class="menu-inner">
+              <a href="./#top">Početna</a>
+              <div style="height: 1px; background: #EDEBE7; margin: 8px 0;"></div>
+              <div style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #6C6F73; padding: 8px 0 4px;">Prototipi</div>
+              <a href="./mehanicki-mjerni-uredaj/">Mehanički mjerni uređaj</a>
+              <a href="./3d-printani-pesar/">3D-printani pesar</a>
+              <div style="height: 1px; background: #EDEBE7; margin: 8px 0;"></div>
+              <a href="./usluge/">Usluge</a>
+              <a href="./o-nama/">O nama</a>
+              <a href="./faq/">Česta pitanja</a>
+              <a href="./blog/">Blog</a>
+              <a href="./kontakt/" style="margin-top: 12px; align-self: flex-start; padding: 14px 24px; background: #1A00A0; color: #FFFFFF; border-radius: 8px; font-weight: 600; font-size: 17px;">Kontakt</a>
+            </nav>
+          </div>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <section id="top" class="sec" style="max-width: 1200px; margin: 0 auto; padding: 128px 24px 96px;">
+    <div class="hero-grid" style="display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 64px; align-items: center;">
+      <div>
+        <h1 class="hero-h1" style="margin: 0; font-size: 72px; line-height: 1.04; font-weight: 600; letter-spacing: -0.02em">Personalizirana medicina<br><span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 600; letter-spacing: 0.02em; color: #1A00A0">oblikovana</span> po mjeri pacijenta</h1>
+        <p style="margin: 40px 0 0; max-width: 54ch; font-size: 20px; line-height: 1.6; color: rgba(16,20,24,0.72);">Spajamo inženjerstvo i medicinu. Od ideje do prototipa: modeliranje, 3D print, istraživanje i razvoj, uz otvorenost za akademsku suradnju.</p>
+        <div class="hero-cta" style="display: flex; gap: 12px; margin-top: 40px;">
+          <a class="mbtn" href="./kontakt/" style="display: inline-block; padding: 16px 24px; background: #1A00A0; color: #FFFFFF; border-radius: 8px; font-size: 16px; font-weight: 600;">Pošaljite upit</a>
+          <a class="mbtn" href="#usluge" style="display: inline-block; padding: 16px 24px; border: 1px solid #C9C6C1; color: #101418; border-radius: 8px; font-size: 16px; font-weight: 600;">Naše usluge</a>
+        </div>
+      </div>
+      <div class="hero-media" style="position: relative; border-radius: 12px; overflow: hidden; aspect-ratio: 1000 / 1150; background: #EAE8E4;">
+        <img width="1000" height="1500" fetchpriority="high" src="./assets/img/hero-print.jpeg" alt="3D print prototipa u laboratoriju PERMEDIS" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; display: block;">
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="background: #E4E1F6; padding: 64px 0;">
+    <div style="max-width: 1200px; margin: 0 auto 48px; padding: 0 24px; text-align: center;">
+      <span style="font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(13,0,82,0.6);">Priznanja i partnerstva</span>
+    </div>
+    <div class="marquee-mask" style="overflow: hidden; width: 100%;">
+      <div class="marquee-track" style="display: flex; width: max-content;">
+        <div style="display: flex; align-items: flex-start; gap: 64px; padding-right: 64px; font-size: 20px; color: #0D0052; white-space: nowrap;">
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>ARCA 2025</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">zlatna medalja</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>MATRIB 2025</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">najbolji rad</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>Rektorova nagrada</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">Sveučilište u Zagrebu</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>ZICER</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">akcelerator</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>UNIZG</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">Sveučilište u Zagrebu</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>FSB</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">Fakultet strojarstva i brodogradnje</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>MEF</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">Medicinski fakultet</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>ARCA 2025</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">zlatna medalja</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>MATRIB 2025</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">najbolji rad</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>Rektorova nagrada</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">Sveučilište u Zagrebu</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>ZICER</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">akcelerator</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>UNIZG</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">Sveučilište u Zagrebu</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>FSB</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">Fakultet strojarstva i brodogradnje</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>MEF</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">Medicinski fakultet</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>ARCA 2025</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">zlatna medalja</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>MATRIB 2025</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">najbolji rad</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>Rektorova nagrada</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">Sveučilište u Zagrebu</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>ZICER</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">akcelerator</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>UNIZG</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">Sveučilište u Zagrebu</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>FSB</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">Fakultet strojarstva i brodogradnje</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>MEF</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">Medicinski fakultet</span></span>
+        </div>
+        <div style="display: flex; align-items: flex-start; gap: 64px; padding-right: 64px; font-size: 20px; color: #0D0052; white-space: nowrap;" aria-hidden="true">
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>ARCA 2025</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">zlatna medalja</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>MATRIB 2025</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">najbolji rad</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>Rektorova nagrada</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">Sveučilište u Zagrebu</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>ZICER</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">akcelerator</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>UNIZG</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">Sveučilište u Zagrebu</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>FSB</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">Fakultet strojarstva i brodogradnje</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>MEF</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">Medicinski fakultet</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>ARCA 2025</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">zlatna medalja</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>MATRIB 2025</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">najbolji rad</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>Rektorova nagrada</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">Sveučilište u Zagrebu</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>ZICER</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">akcelerator</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>UNIZG</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">Sveučilište u Zagrebu</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>FSB</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">Fakultet strojarstva i brodogradnje</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>MEF</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">Medicinski fakultet</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>ARCA 2025</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">zlatna medalja</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>MATRIB 2025</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">najbolji rad</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>Rektorova nagrada</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">Sveučilište u Zagrebu</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>ZICER</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">akcelerator</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>UNIZG</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">Sveučilište u Zagrebu</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>FSB</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">Fakultet strojarstva i brodogradnje</span></span>
+          <span style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;"><span>MEF</span><span style="font-size: 16px; color: rgba(13,0,82,0.6);">Medicinski fakultet</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="problem" class="sec" style="max-width: 1200px; margin: 0 auto; padding: 128px 24px;">
+    <div class="grid2" style="display: grid; grid-template-columns: 7fr 5fr; gap: 24px; align-items: end;">
+      <div>
+      <span style="font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: #6C6F73;">Klinički problem</span>
+      <h2 style="margin: 12px 0 0; font-size: 48px; line-height: 1.12; font-weight: 600; letter-spacing: -0.015em;">Standardni proizvodi ne odgovaraju <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 700; letter-spacing: 0.02em; color: #1A00A0;">svakom pacijentu</span></h2>
+      </div>
+      <p style="margin: 0; align-self: end; max-width: 60ch; font-size: 20px; line-height: 1.6; color: rgba(16,20,24,0.72);">Prvi prototip razvijamo za prolaps zdjeličnih organa. Pesari dolaze u fiksnim veličinama, pa liječnik isprobava jednu za drugom dok ne nađe onu koja drži. U dentalnoj i veterinarskoj praksi priča je ista.</p>
+    </div>
+    <div class="grid2" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 0; margin-top: 64px; border-top: 1px solid #E4E2DE;">
+      <div style="padding: 32px 32px 32px 0; border-bottom: 1px solid #E4E2DE;">
+        <div style="font-size: 14px; color: #1A00A0; letter-spacing: 0.08em;">01</div>
+        <p style="margin: 12px 0 0; font-size: 20px; line-height: 1.5; max-width: 44ch;">Loše prianjanje stvara nelagodu i pacijentica prekine terapiju.</p>
+      </div>
+      <div style="padding: 32px 0 32px 32px; border-bottom: 1px solid #E4E2DE; border-left: 1px solid #E4E2DE;">
+        <div style="font-size: 14px; color: #1A00A0; letter-spacing: 0.08em;">02</div>
+        <p style="margin: 12px 0 0; font-size: 20px; line-height: 1.5; max-width: 44ch;">Fiksne veličine ne pokrivaju sve anatomije.</p>
+      </div>
+      <div style="padding: 32px 32px 32px 0; border-bottom: 1px solid #E4E2DE;">
+        <div style="font-size: 14px; color: #1A00A0; letter-spacing: 0.08em;">03</div>
+        <p style="margin: 12px 0 0; font-size: 20px; line-height: 1.5; max-width: 44ch;">Isprobavanje modela troši vrijeme liječnika i pacijentice.</p>
+      </div>
+      <div style="padding: 32px 0 32px 32px; border-bottom: 1px solid #E4E2DE; border-left: 1px solid #E4E2DE;">
+        <div style="font-size: 14px; color: #1A00A0; letter-spacing: 0.08em;">04</div>
+        <p style="margin: 12px 0 0; font-size: 20px; line-height: 1.5; max-width: 44ch;">Print servisi isprintaju ono što im pošaljete. Mjerenje ostaje na vama.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="position: relative; overflow: hidden; background: #E4E1F6; padding: 128px 24px;">
+    <div class="grid2" style="position: relative; z-index: 2; max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 7fr 5fr; gap: 48px; align-items: end;">
+      <div>
+        <span style="font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(13,0,82,0.65);">Spremni za suradnju</span>
+        <h2 style="margin: 16px 0 0; font-size: 48px; line-height: 1.1; font-weight: 600; letter-spacing: -0.015em; color: #0D0052;">Imate ideju ili <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 700; letter-spacing: 0.02em; color: #1A00A0;">izazov</span>?</h2>
+        <p style="margin: 20px 0 0; max-width: 52ch; font-size: 20px; line-height: 1.6; color: rgba(13,0,82,0.78);">Pošaljite nam upit i javit ćemo se s rokom i okvirnom cijenom u roku od 48 sati.</p>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: flex-start;">
+        <a class="mbtn" href="./kontakt/" style="display: inline-flex; align-items: center; gap: 10px; padding: 16px 28px; background: #1A00A0; color: #FFFFFF; border-radius: 8px; font-size: 16px; font-weight: 600;">Pošaljite upit
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#FFFFFF" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg>
+        </a>
+        <button class="mbtn" type="button" onclick="navigator.clipboard?navigator.clipboard.writeText('info@permedis.com'):0" style="display: inline-flex; align-items: center; gap: 10px; padding: 16px 28px; background: transparent; color: #0D0052; border: none; border-radius: 8px; font-size: 16px; font-weight: 600; cursor: pointer; font-family: inherit;"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5.5" y="5.5" width="8" height="8" rx="1.5"></rect><path d="M11 5.5V4A1.5 1.5 0 0 0 9.5 2.5h-6A1.5 1.5 0 0 0 2 4v6A1.5 1.5 0 0 0 3.5 11.5H5"></path></svg>Kopiraj e-mail</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="usluge" class="sec" style="max-width: 1200px; margin: 0 auto; padding: 128px 24px;">
+    <div class="grid2" style="display: grid; grid-template-columns: 7fr 5fr; gap: 24px;">
+      <div>
+        <span style="font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: #6C6F73;">Usluge</span>
+        <h2 style="margin: 12px 0 0; font-size: 48px; line-height: 1.12; font-weight: 600; letter-spacing: -0.015em;">Što možete naručiti <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 700; letter-spacing: 0.02em; color: #1A00A0;">danas</span></h2>
+      </div>
+      <p style="margin: 0; align-self: start; max-width: 60ch; font-size: 20px; line-height: 1.6; color: rgba(16,20,24,0.72);">Dok pesar prolazi certifikaciju, radimo poslove za koje opremu i znanje već imamo. Naplaćujemo po projektu, bez pretplate i minimalne količine.</p>
+    </div>
+    <div class="grid4" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 64px;">
+        <div style="border-top: 1px solid #E4E2DE; padding: 24px 0 0;">
+          <div style="font-size: 14px; color: #1A00A0; letter-spacing: 0.08em;">01</div>
+          <h3 style="margin: 12px 0 0; font-size: 24px; line-height: 1.2; font-weight: 600;">3D skeniranje</h3>
+          <p style="margin: 12px 0 0; max-width: 34ch; font-size: 18px; line-height: 1.6; color: rgba(16,20,24,0.72);">Skeniramo anatomiju, alat ili postojeći proizvod i predajemo čist 3D model.</p>
+        </div>
+        <div style="border-top: 1px solid #E4E2DE; padding: 24px 0 0;">
+          <div style="font-size: 14px; color: #1A00A0; letter-spacing: 0.08em;">02</div>
+          <h3 style="margin: 12px 0 0; font-size: 24px; line-height: 1.2; font-weight: 600;">Modeliranje</h3>
+          <p style="margin: 12px 0 0; max-width: 34ch; font-size: 18px; line-height: 1.6; color: rgba(16,20,24,0.72);">Iz snimke, skena ili skice napravimo model spreman za proizvodnju.</p>
+        </div>
+        <div style="border-top: 1px solid #E4E2DE; padding: 24px 0 0;">
+          <div style="font-size: 14px; color: #1A00A0; letter-spacing: 0.08em;">03</div>
+          <h3 style="margin: 12px 0 0; font-size: 24px; line-height: 1.2; font-weight: 600;">3D print</h3>
+          <p style="margin: 12px 0 0; max-width: 34ch; font-size: 18px; line-height: 1.6; color: rgba(16,20,24,0.72);">Printamo prototipove, kalupe i anatomske edukacijske modele.</p>
+        </div>
+        <div style="border-top: 1px solid #E4E2DE; padding: 24px 0 0;">
+          <div style="font-size: 14px; color: #1A00A0; letter-spacing: 0.08em;">04</div>
+          <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-top: 12px;">
+            <h3 style="margin: 0; font-size: 24px; line-height: 1.2; font-weight: 600;">Konzultacije</h3>
+            <span style="display: inline-flex; align-items: center; padding: 4px 10px; background: #E4E1F6; color: #0D0052; border-radius: 999px; font-size: 13px; font-weight: 600; letter-spacing: 0.02em; white-space: nowrap;">do 1h</span>
+          </div>
+          <p style="margin: 12px 0 0; max-width: 34ch; font-size: 18px; line-height: 1.6; color: rgba(16,20,24,0.72);">Prođemo što je izvedivo, u kojem materijalu i po kojoj cijeni, prije nego potrošite proračun.</p>
+        </div>
+    </div>
+    <div style="margin-top: 48px; display: flex; justify-content: flex-start;">
+      <a class="mbtn" href="./usluge/" style="display: inline-flex; align-items: center; gap: 10px; padding: 16px 24px; background: #1A00A0; color: #FFFFFF; border-radius: 8px; font-size: 16px; font-weight: 600;">Detaljnije o uslugama
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#FFFFFF" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg>
+      </a>
+    </div>
+  </section>
+
+  <section id="proces" class="sec" style="max-width: 1200px; margin: 0 auto; padding: 128px 24px;">
+    <span style="font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: #6C6F73;">Naš proces</span>
+    <div class="grid2" style="display: grid; grid-template-columns: 7fr 5fr; gap: 24px; margin-top: 12px;">
+      <h2 style="margin: 0; font-size: 48px; line-height: 1.12; font-weight: 600; letter-spacing: -0.015em;">Od upita do <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 700; letter-spacing: 0.02em; color: #1A00A0;">isporuke</span></h2>
+      <p style="margin: 0; align-self: end; max-width: 60ch; font-size: 20px; line-height: 1.6; color: rgba(16,20,24,0.72);">Najčešće nas pitaju koliko traje. Zato rok dobijete u ponudi, prije nego potvrdite posao.</p>
+    </div>
+
+    <div style="margin-top: 64px; border-top: 1px solid #E4E2DE;">
+      <div class="grid2" style="display: grid; grid-template-columns: 4fr 8fr; gap: 24px; padding: 48px 0; border-bottom: 1px solid #E4E2DE;">
+        <div>
+          <div style="font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #1A00A0;">Korak 01</div>
+          <h3 style="margin: 12px 0 0; font-size: 32px; line-height: 1.15; font-weight: 600;">Upit i ponuda</h3>
+        </div>
+        <div>
+          <p style="margin: 0; max-width: 65ch; font-size: 20px; line-height: 1.6; color: rgba(16,20,24,0.72);">Pišete nam što vam treba. Potvrdu dobijete odmah, a odgovor čovjeka u 48 sati, s rokom i cijenom.</p>
+        </div>
+      </div>
+      <div class="grid2" style="display: grid; grid-template-columns: 4fr 8fr; gap: 24px; padding: 48px 0; border-bottom: 1px solid #E4E2DE;">
+        <div>
+          <div style="font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #1A00A0;">Korak 02</div>
+          <h3 style="margin: 12px 0 0; font-size: 32px; line-height: 1.15; font-weight: 600;">Mjerenje i skeniranje</h3>
+        </div>
+        <div>
+          <p style="margin: 0; max-width: 65ch; font-size: 20px; line-height: 1.6; color: rgba(16,20,24,0.72);">Dimenzije uzimamo mjernim uređajem ili skenerom, u vašoj ordinaciji ili laboratoriju. Ako model već imate, preskačemo ovaj korak.</p>
+        </div>
+      </div>
+      <div class="grid2" style="display: grid; grid-template-columns: 4fr 8fr; gap: 24px; padding: 48px 0; border-bottom: 1px solid #E4E2DE;">
+        <div>
+          <div style="font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #1A00A0;">Korak 03</div>
+          <h3 style="margin: 12px 0 0; font-size: 32px; line-height: 1.15; font-weight: 600;">Modeliranje</h3>
+        </div>
+        <div>
+          <p style="margin: 0; max-width: 65ch; font-size: 20px; line-height: 1.6; color: rgba(16,20,24,0.72);">Inženjer napravi 3D model i pošalje ga vama na potvrdu. Mijenjamo ga dok ne odgovara onome što ćete koristiti u praksi.</p>
+        </div>
+      </div>
+      <div class="grid2" style="display: grid; grid-template-columns: 4fr 8fr; gap: 24px; padding: 48px 0; border-bottom: 1px solid #E4E2DE;">
+        <div>
+          <div style="font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #1A00A0;">Korak 04</div>
+          <h3 style="margin: 12px 0 0; font-size: 32px; line-height: 1.15; font-weight: 600;">Proizvodnja i isporuka</h3>
+        </div>
+        <div>
+          <p style="margin: 0; max-width: 65ch; font-size: 20px; line-height: 1.6; color: rgba(16,20,24,0.72);">Printamo, pregledamo svaki komad i dostavljamo. Nakon isporuke ostajemo dostupni za izmjene i dodatne komade.</p>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top: 64px; height: 400px; border: 1px solid #E4E2DE; border-radius: 8px; overflow: hidden;">
+      <img width="600" height="400" loading="lazy" decoding="async" src="./assets/img/svc-print.jpg" alt="3D printer u radu" style="display: block; width: 100%; height: 100%; object-fit: cover;">
+    </div>
+  </section>
+
+  <section id="reference" class="sec" style="background: #F3F1EC; padding: 128px 0;">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 0 24px;">
+      <div style="max-width: 920px; margin-left: auto; margin-right: auto; text-align: center;">
+        <blockquote style="margin: 0;">
+          <p class="testi-quote" style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 40px; line-height: 1.3; color: #101418; text-wrap: balance;">„Obratili smo se PERMEDIS-u za 3D print silikona i razvoj alata. Od prvog razgovora smo jasno definirali potrebe i kontinuiranim radom došli do željenih ishoda. Preporučio bih ih zbog stručnosti, specifičnih znanja i pouzdanosti."</p>
+          <div style="margin-top: 36px;">
+            <div style="font-size: 18px; font-weight: 600;">Goran Marić, oftalmolog</div>
+            <div style="margin-top: 4px; font-size: 16px; color: #6C6F73;">VaMa Medical Innovations d.o.o.</div>
+          </div>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="blog" class="sec" data-blog-latest hidden style="max-width: 1200px; margin: 0 auto; padding: 128px 24px;">
+    <span style="font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: #6C6F73;">Blog</span>
+    <h2 style="margin: 12px 0 0; font-size: 48px; line-height: 1.12; font-weight: 600; letter-spacing: -0.015em;">Najnovije s <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 700; letter-spacing: 0.02em; color: #1A00A0;">bloga</span></h2>
+    <div data-blog-cards style="margin-top: 64px;"></div>
+    <div style="margin-top: 48px; display: flex; justify-content: flex-start;">
+      <a class="mbtn" href="./blog/" style="display: inline-flex; align-items: center; gap: 10px; padding: 16px 24px; background: #1A00A0; color: #FFFFFF; border-radius: 8px; font-size: 16px; font-weight: 600;">Svi članci
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#FFFFFF" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"></path></svg>
+      </a>
+    </div>
+  </section>
+
+  <footer style="background: #101418; border-top: 1px solid rgba(255,255,255,0.12); padding: 64px 24px;">
+    <div class="footer-grid" style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px 40px;">
+      <div>
+        <img width="2554" height="646" loading="lazy" decoding="async" src="./assets/img/logo.png" alt="PERMEDIS — personalised medical solutions" style="display: block; height: 52px; width: auto; filter: brightness(0) invert(1);">
+        <p style="margin: 16px 0 0; max-width: 40ch; font-size: 16px; line-height: 1.6; color: rgba(255,255,255,0.56);">Personalizirani medicinski proizvodi izrađeni po stvarnoj anatomiji.</p>
+      </div>
+      <div>
+        <div style="font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.56);">Kompanija</div>
+        <div style="margin-top: 16px; display: flex; flex-direction: column; gap: 12px; font-size: 16px;">
+          <a href="./#top" style="color: #FFFFFF;">Početna</a>
+          <a href="./usluge/" style="color: #FFFFFF;">Usluge</a>
+          <a href="./kontakt/" style="color: #FFFFFF;">Kontakt</a>
+        </div>
+      </div>
+      <div>
+        <div style="font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.56);">Priznanja</div>
+        <div style="margin-top: 16px; display: flex; flex-direction: column; gap: 12px; font-size: 16px;">
+          <span style="color: rgba(255,255,255,0.72);">ARCA 2025, zlatna medalja</span>
+          <span style="color: rgba(255,255,255,0.72);">MATRIB 2025, najbolji rad</span>
+          <span style="color: rgba(255,255,255,0.72);">Rektorova nagrada</span>
+        </div>
+      </div>
+      <div>
+        <div style="font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.56);">Kontakt</div>
+        <div style="margin-top: 16px; display: flex; flex-direction: column; gap: 12px; font-size: 16px; color: rgba(255,255,255,0.72);">
+          <a href="mailto:info@permedis.com" style="color: #FFFFFF;">info@permedis.com</a>
+          <span>Avenija Dubrovnik 15<br>10000 Zagreb</span>
+          <span>Stjepan Vranjković<br>Founder &amp; CEO</span>
+        </div>
+      </div>
+      <div style="grid-column: 1 / -1; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.12); display: flex; flex-direction: column; gap: 16px;">
+        <img loading="lazy" decoding="async" src="./assets/img/zicer-logo.svg" alt="ZICER" width="210" height="66" style="display: block; width: 210px; height: auto; filter: brightness(0) invert(1);">
+        <span style="max-width: 40ch; font-size: 14px; line-height: 1.6; color: rgba(255,255,255,0.56);">Član ZICER akceleratora.</span>
+      </div>
+      <div style="grid-column: 1 / -1; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.12); display: flex; flex-direction: column; gap: 16px; font-size: 14px; color: rgba(255,255,255,0.56);">
+        <span>PERMEDIS d.o.o., Avenija Dubrovnik 15, 10000 Zagreb · OIB 33958600636 · © 2026</span>
+        <span style="display: flex; gap: 24px;">
+          <a href="#" style="color: rgba(255,255,255,0.56);">Privatnost</a>
+          <a href="#" style="color: rgba(255,255,255,0.56);">Uvjeti</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+</div>
+<script>
+(function(){
+  var SEL='h1,h2,h3,h4,p,li,figure,blockquote,img,details';
+  var SCOPED=SEL.split(',').map(function(s){return 'section '+s;}).join(',');
+  function check(){var vh=window.innerHeight||document.documentElement.clientHeight;
+    document.querySelectorAll('.reveal:not(.in)').forEach(function(el){var r=el.getBoundingClientRect();if(r.top<vh*0.92&&r.bottom>0)el.classList.add('in');});}
+  var gid=0;
+  function tag(){[].slice.call(document.querySelectorAll(SCOPED)).forEach(function(el){
+    if(el.hasAttribute('data-rev'))return;var anc=el.parentElement&&el.parentElement.closest(SEL);if(anc)return;
+    el.setAttribute('data-rev','1');el.classList.add('reveal');
+    var p=el.parentElement;if(p){if(p.__gid==null){p.__gid=++gid;p.__gc=0;}var i=p.__gc++;el.style.transitionDelay=Math.min(i*70,420)+'ms';}});check();}
+  function start(){tag();new MutationObserver(tag).observe(document.body,{childList:true,subtree:true});
+    document.addEventListener('scroll',check,true);window.addEventListener('resize',check);
+    var n=0,iv=setInterval(function(){check();if(++n>20)clearInterval(iv);},150);}
+  document.addEventListener('click',function(e){var t=e.target;var btn=t.closest&&t.closest('.hb');
+    if(btn){e.stopPropagation();var hh=btn.closest('header');if(hh){var o=hh.classList.toggle('nav-open');btn.setAttribute('aria-expanded',o?'true':'false');}return;}
+    var link=t.closest&&t.closest('.menu-inner a');if(link){var lh=link.closest('header');if(lh)lh.classList.remove('nav-open');return;}
+    var op=document.querySelector('header.nav-open');if(op&&!op.contains(t))op.classList.remove('nav-open');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){var oe=document.querySelector('header.nav-open');if(oe){oe.classList.remove('nav-open');var b=oe.querySelector('.hb');if(b)b.setAttribute('aria-expanded','false');}}});
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+})();
+</script>
+</body>
+</html>

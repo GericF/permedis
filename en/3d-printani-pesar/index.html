@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Custom 3D printed pessary | Permedis</title>
+<meta name="description" content="An early prototype of a custom 3D printed pessary for pelvic organ prolapse, built from real patient dimensions in biocompatible material. Learn more and get in touch.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://permedis.com/en/3d-printani-pesar/">
+<link rel="alternate" hreflang="hr" href="https://permedis.com/3d-printani-pesar/">
+<link rel="alternate" hreflang="en" href="https://permedis.com/en/3d-printani-pesar/">
+<link rel="alternate" hreflang="x-default" href="https://permedis.com/3d-printani-pesar/">
+<link rel="icon" type="image/png" href="../../assets/img/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Permedis">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="hr_HR">
+<meta property="og:title" content="Custom 3D printed pessary | Permedis">
+<meta property="og:description" content="An early prototype of a custom 3D printed pessary for pelvic organ prolapse, built from real patient dimensions in biocompatible material. Learn more and get in touch.">
+<meta property="og:url" content="https://permedis.com/en/3d-printani-pesar/">
+<meta property="og:image" content="https://permedis.com/assets/img/about-hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Custom 3D printed pessary | Permedis">
+<meta name="twitter:description" content="An early prototype of a custom 3D printed pessary for pelvic organ prolapse, built from real patient dimensions in biocompatible material. Learn more and get in touch.">
+<meta name="twitter:image" content="https://permedis.com/assets/img/about-hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://unpkg.com/three@0.184.0/build/three.module.js",
+    "three/addons/controls/OrbitControls.js": "https://unpkg.com/three@0.184.0/examples/jsm/controls/OrbitControls.js",
+    "three/addons/exporters/OBJExporter.js": "https://unpkg.com/three@0.184.0/examples/jsm/exporters/OBJExporter.js",
+    "three/addons/exporters/GLTFExporter.js": "https://unpkg.com/three@0.184.0/examples/jsm/exporters/GLTFExporter.js"
+  }
+}
+</script>
+<script src="../../assets/js/three-d-stage.js"></script>
+<style>
+
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: #FFFFFF; color: #101418; font-family: "Instrument Sans", Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: #1A00A0; text-decoration: none; }
+  a:hover { color: #12006F; }
+  p { text-wrap: pretty; }
+  .nav-dd-menu { display: none; position: absolute; top: 100%; left: 0; padding-top: 14px; z-index: 40; }
+  .nav-dd:hover .nav-dd-menu { display: block; }
+  .navlinks a { white-space: nowrap; }
+  @media (max-width: 768px) {
+    h1 + p, h2 + p, h3 + p, h4 + p { margin-top: 16px !important; }
+    h1:has(+ p), h2:has(+ p), h3:has(+ p), h4:has(+ p) { margin-bottom: 0 !important; }
+    .grid2:not([style*="gap: 0"]) { row-gap: 16px !important; }
+    .grid2:not([style*="gap: 0"]) > p { margin-top: 0 !important; }
+    .grid2:not([style*="gap: 0"]) > div { padding-top: 0 !important; padding-bottom: 0 !important; }
+    #problem .grid2:not([style*="gap: 0"]) > div { padding-top: 0 !important; padding-bottom: 0 !important; }
+    [style*="flex-direction: column"][style*="gap: 16px"] > p { margin-top: 0 !important; }
+    header > div { padding-left: 24px !important; padding-right: 24px !important; }
+    .navlinks { display: none !important; } .nav-cta { display: none !important; }
+    div:has(> .mbtn) { flex-direction: column !important; align-items: stretch !important; }
+    .mbtn { width: 100% !important; justify-content: center !important; text-align: center !important; } .nav-menu { display: inline-block !important; } .footer-grid { grid-template-columns: 1fr !important; }
+    .sec { padding: 48px 24px !important; }
+    .cs-hero { font-size: 32px !important; line-height: 1.12 !important; }
+    .cs-intro { grid-template-columns: 1fr !important; }
+    .cs-specs { grid-template-columns: 1fr !important; }
+    .cs-stage { height: 360px !important; }
+    .cs-foot-grid { grid-template-columns: 1fr !important; }
+  }
+  @media (max-width: 767px) {
+    .cs-cta { grid-template-columns: 1fr !important; gap: 24px !important; }
+    .cta-h2 { font-size: 32px !important; line-height: 1.12 !important; }
+  }
+  three-d-stage:not(:defined) { visibility: hidden; }
+  .reveal { opacity: 0; transform: translateY(28px); transition: opacity .8s cubic-bezier(.16,1,.3,1), transform .8s cubic-bezier(.16,1,.3,1); }
+  .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce){ .reveal, .reveal.in { opacity: 1 !important; transform: none !important; transition: none !important; } }
+  .nav-menu { position: static; display: none; }
+  .nav-menu summary { list-style: none; cursor: pointer; }
+  .nav-menu summary::-webkit-details-marker { display: none; }
+  .nav-menu summary::marker { content: ""; }
+  .hb { width: 44px; height: 44px; display: inline-flex; flex-direction: column; justify-content: center; align-items: center; gap: 6px; }
+  .hb span { display: block; width: 26px; height: 2px; background: #101418; border-radius: 2px; transition: transform .3s cubic-bezier(.16,1,.3,1), opacity .2s ease; }
+  .nav-menu[open] .hb span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+  .nav-menu[open] .hb span:nth-child(2) { opacity: 0; }
+  .nav-menu[open] .hb span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+  .menu-panel { position: absolute; left: 0; right: 0; top: 100%; background: #FFFFFF; border-bottom: 1px solid #E4E2DE; box-shadow: 0 24px 48px rgba(16,20,24,0.12); }
+  .nav-menu[open] .menu-panel { animation: menuIn .34s cubic-bezier(.16,1,.3,1); }
+  @keyframes menuIn { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: none; } }
+  .menu-inner { max-width: 1200px; margin: 0 auto; padding: 16px 24px 28px; display: flex; flex-direction: column; }
+  .menu-inner > a { color: #101418; font-size: 20px; padding: 12px 0; }
+  .menu-inner > a:hover { color: #1A00A0; }
+
+  a{transition:color .15s ease;}
+  .navlinks a:hover{color:#1A00A0;}
+  .menu-inner>a:hover{color:#1A00A0;}
+  .nav-dd-menu a:hover{background:#F3F1EC;color:#1A00A0;}
+  .nav-cta:hover{background:#12006F !important;}
+  .mbtn:hover{background:#12006F !important;}
+  input:focus,select:focus,textarea:focus{border-color:#1A00A0 !important;outline:none;}
+
+  @media (min-width: 769px) and (max-width: 980px) { .navlinks, .nav-cta { display: none !important; } .nav-menu { display: inline-block !important; } header > div { grid-template-columns: 1fr auto !important; } }
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"ProfessionalService","@id":"https://permedis.com/#org","name":"Permedis","legalName":"PERMEDIS d.o.o.","url":"https://permedis.com/","logo":"https://permedis.com/assets/img/logo.png","image":"https://permedis.com/assets/img/about-hero.jpg","description":"Custom patient-specific 3D printed medical products — 3D scanning, modelling and biocompatible printing.","email":"info@permedis.com","areaServed":["Croatia","Balkans","Europe"],"founder":{"@id":"https://permedis.com/#stjepan"},"sameAs":["https://www.instagram.com/thepermedis/","https://www.linkedin.com/company/permedis/"]},
+{"@type":"Person","@id":"https://permedis.com/#stjepan","name":"Stjepan Vranjković","jobTitle":"Founder & CEO","worksFor":{"@id":"https://permedis.com/#org"}}
+]}
+</script>
+</head>
+<body>
+<div style="width: 100%; overflow-x: hidden; padding-top: 81px;">
+
+  <header style="position: fixed; top: 0; left: 0; right: 0; z-index: 40; background: rgba(255,255,255,0.96); border-bottom: 1px solid #E4E2DE;">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 20px 24px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 24px;">
+      <a href="../../en/#top" style="justify-self: start; display: inline-flex; align-items: center;">
+        <img width="2554" height="646" loading="lazy" decoding="async" src="../../assets/img/logo.png" alt="PERMEDIS — personalised medical solutions" style="display: block; height: 40px; width: auto;">
+      </a>
+      <nav class="navlinks" style="justify-self: center; display: flex; align-items: center; gap: 28px; font-size: 16px;">
+        <a href="../../en/#top" style="color: #101418;">Home</a>
+        <div class="nav-dd" style="position: relative;">
+          <a href="../../en/mehanicki-mjerni-uredaj/" style="color: #1A00A0; font-weight: 600; display: inline-flex; align-items: center; gap: 6px;">Prototypes<svg width="10" height="6" viewBox="0 0 10 6" fill="none" style="margin-top:1px;"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+          <div class="nav-dd-menu">
+            <div style="background: #FFFFFF; border: 1px solid #E4E2DE; border-radius: 12px; box-shadow: 0 18px 40px rgba(16,20,24,0.12); padding: 8px; min-width: 240px; display: flex; flex-direction: column;">
+              <a href="../../en/mehanicki-mjerni-uredaj/" style="color: #101418; padding: 12px 14px; border-radius: 8px;">Mechanical measuring device</a>
+              <a href="../../en/3d-printani-pesar/" style="color: #101418; padding: 12px 14px; border-radius: 8px;">3D-printed pessary</a>
+            </div>
+          </div>
+        </div>
+        <a href="../../en/usluge/" style="color: #101418;">Services</a>
+        <a href="../../en/o-nama/" style="color: #101418;">About us</a>
+        <a href="../../en/faq/" style="color: #101418;">FAQ</a>
+        <a href="../../en/blog/" style="color: #101418;">Blog</a>
+      </nav>
+      <div style="justify-self: end; display: flex; align-items: center; gap: 18px;">
+        <div style="display: flex; align-items: center; gap: 8px; font-size: 14px;">
+          <a href="../../3d-printani-pesar/" style="color: #6C6F73;">HR</a>
+          <span style="color: #6C6F73;">/</span>
+          <a href="../../en/3d-printani-pesar/" style="color: #101418; font-weight: 600;">EN</a>
+        </div>
+        <a class="nav-cta" href="../../en/kontakt/" style="padding: 12px 22px; background: #1A00A0; color: #FFFFFF; border-radius: 8px; font-weight: 600; font-size: 16px;">Contact</a>
+        <details class="nav-menu">
+          <summary class="hb" aria-label="Menu"><span></span><span></span><span></span></summary>
+          <div class="menu-panel">
+            <nav class="menu-inner">
+              <a href="../../en/#top">Home</a>
+              <div style="height: 1px; background: #EDEBE7; margin: 8px 0;"></div>
+              <div style="font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #6C6F73; padding: 8px 0 4px;">Prototypes</div>
+              <a href="../../en/mehanicki-mjerni-uredaj/">Mechanical measuring device</a>
+              <a href="../../en/3d-printani-pesar/">3D-printed pessary</a>
+              <div style="height: 1px; background: #EDEBE7; margin: 8px 0;"></div>
+              <a href="../../en/usluge/">Services</a>
+              <a href="../../en/o-nama/">About us</a>
+              <a href="../../en/faq/">FAQ</a>
+              <a href="../../en/blog/">Blog</a>
+              <a href="../../en/kontakt/" style="margin-top: 12px; align-self: flex-start; padding: 14px 24px; background: #1A00A0; color: #FFFFFF; border-radius: 8px; font-weight: 600; font-size: 17px;">Contact</a>
+            </nav>
+          </div>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <section class="sec" style="max-width: 1200px; margin: 0 auto; padding: 48px 24px 24px;">
+    <div style="display: flex; align-items: center; gap: 10px; font-size: 14px; color: #6C6F73;">
+      <a href="../../en/#top" style="color: #6C6F73;">Home</a>
+      <span>/</span>
+      <a href="../../en/3d-printani-pesar/" style="color: #6C6F73;">Prototypes</a>
+      <span>/</span>
+      <span style="color: #101418;">3D-printed pessary</span>
+    </div>
+    <div style="margin-top: 20px; display: flex; align-items: center; gap: 12px;">
+      <span style="font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: #1A00A0;">Prototype 02 · Product</span>
+    </div>
+
+    <div class="cs-stage" style="position: relative; margin-top: 20px; height: 560px; border: 1px solid #E4E2DE; border-radius: 12px; overflow: hidden; background: #EFEEEB;">
+      <three-d-stage id="pesar-stage" name="cubic-pesar" background="#EFEEEB" autorotate="" style="display: block; width: 100%; height: 100%;"></three-d-stage>
+      <div style="position: absolute; left: 16px; bottom: 16px; display: flex; align-items: center; gap: 8px; padding: 8px 12px; background: rgba(16,20,24,0.72); color: #FFFFFF; border-radius: 6px; font-size: 13px; letter-spacing: 0.04em; pointer-events: none;"><span style="font-family: ui-monospace, 'SF Mono', Menlo, monospace;">3D</span>Drag to rotate · scroll to zoom · right-click to pan</div>
+    </div>
+    <p style="margin: 14px 0 0; font-size: 14px; color: #6C6F73;">Interactive view of an early prototype. The geometry is simplified for the web.</p>
+  </section>
+
+  <section class="sec" style="max-width: 1200px; margin: 0 auto; padding: 40px 24px 96px;">
+    <div class="cs-intro" style="display: grid; grid-template-columns: 7fr 5fr; gap: 48px; align-items: start;">
+      <div>
+        <h1 class="cs-hero" style="margin: 0; font-size: 60px; line-height: 1.06; font-weight: 600; letter-spacing: -0.02em;">3D-printed <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 600; letter-spacing: 0.02em; color: #1A00A0;">pessary</span></h1>
+        <p style="margin: 24px 0 0; max-width: 60ch; font-size: 20px; line-height: 1.65; color: rgba(16,20,24,0.72);">An early pessary prototype for pelvic organ prolapse. Instead of fixed sizes, we derive the geometry from dimensions measured on the patient and print the pessary in a biocompatible material. The goal is a better fit, less discomfort and a greater chance the patient continues treatment.</p>
+      </div>
+      <div style="background: #F7F6F4; border: 1px solid #E4E2DE; border-radius: 12px; padding: 28px;">
+        <div style="font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase; color: #6C6F73;">In brief</div>
+        <ul style="margin: 20px 0 0; padding: 0; list-style: none; display: grid; gap: 16px; font-size: 17px; line-height: 1.5;">
+          <li style="display: flex; gap: 12px;"><span style="flex: none; width: 8px; height: 8px; margin-top: 8px; background: #1A00A0; border-radius: 4px;"></span>Materials per ISO 10993</li>
+          <li style="display: flex; gap: 12px;"><span style="flex: none; width: 8px; height: 8px; margin-top: 8px; background: #1A00A0; border-radius: 4px;"></span>Class IIa under the MDR, in preparation for HALMED</li>
+          <li style="display: flex; gap: 12px;"><span style="flex: none; width: 8px; height: 8px; margin-top: 8px; background: #1A00A0; border-radius: 4px;"></span>Geometry from the patient's real dimensions</li>
+          <li style="display: flex; gap: 12px;"><span style="flex: none; width: 8px; height: 8px; margin-top: 8px; background: #1A00A0; border-radius: 4px;"></span>Developed with MEF physicians and FSB engineers</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cs-specs" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 72px; border-top: 1px solid #E4E2DE; padding-top: 48px;">
+      <div>
+        <div style="font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #1A00A0;">Status</div>
+        <p style="margin: 12px 0 0; font-size: 19px; line-height: 1.55; max-width: 34ch;">Early prototype. In testing on models and samples.</p>
+      </div>
+      <div>
+        <div style="font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #1A00A0;">Material</div>
+        <p style="margin: 12px 0 0; font-size: 19px; line-height: 1.55; max-width: 34ch;">Biocompatible polymers per ISO 10993, suited to tissue contact.</p>
+      </div>
+      <div>
+        <div style="font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #1A00A0;">Regulatory</div>
+        <p style="margin: 12px 0 0; font-size: 19px; line-height: 1.55; max-width: 34ch;">Classified as Class IIa under the MDR, in preparation for HALMED.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="background: #E4E1F6; padding: 112px 24px;">
+    <div style="max-width: 1200px; margin: 0 auto;">
+      <div class="cs-cta" style="display: grid; grid-template-columns: 7fr 5fr; gap: 24px; align-items: end;">
+        <div>
+          <span style="display: block; line-height: 1; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(13,0,82,0.65);">Interested in working together?</span>
+          <h2 class="cta-h2" style="margin: 20px 0 0; font-size: 48px; line-height: 1.1; font-weight: 600; letter-spacing: -0.015em; color: #0D0052;">Let's talk about <span style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 700; letter-spacing: 0.02em; color: #0D0052;">the pessary</span></h2>
+        </div>
+        <div style="display: flex; justify-content: flex-start;">
+          <a class="mbtn" href="../../en/kontakt/" style="display: inline-block; padding: 16px 28px; background: #1A00A0; color: #FFFFFF; border-radius: 8px; font-size: 16px; font-weight: 600;">Send an enquiry</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer style="background: #101418; border-top: 1px solid rgba(255,255,255,0.12); padding: 64px 24px;">
+    <div class="footer-grid" style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px 40px;">
+      <div>
+        <img width="2554" height="646" loading="lazy" decoding="async" src="../../assets/img/logo.png" alt="PERMEDIS — personalised medical solutions" style="display: block; height: 52px; width: auto; filter: brightness(0) invert(1);">
+        <p style="margin: 16px 0 0; max-width: 40ch; font-size: 16px; line-height: 1.6; color: rgba(255,255,255,0.56);">Personalised medical products made to real anatomy.</p>
+      </div>
+      <div>
+        <div style="font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.56);">Company</div>
+        <div style="margin-top: 16px; display: flex; flex-direction: column; gap: 12px; font-size: 16px;">
+          <a href="../../en/#top" style="color: #FFFFFF;">Home</a>
+          <a href="../../en/usluge/" style="color: #FFFFFF;">Services</a>
+          <a href="../../en/kontakt/" style="color: #FFFFFF;">Contact</a>
+        </div>
+      </div>
+      <div>
+        <div style="font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.56);">Awards</div>
+        <div style="margin-top: 16px; display: flex; flex-direction: column; gap: 12px; font-size: 16px;">
+          <span style="color: rgba(255,255,255,0.72);">ARCA 2025, gold medal</span>
+          <span style="color: rgba(255,255,255,0.72);">MATRIB 2025, best paper</span>
+          <span style="color: rgba(255,255,255,0.72);">Rector's Award</span>
+        </div>
+      </div>
+      <div>
+        <div style="font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.56);">Contact</div>
+        <div style="margin-top: 16px; display: flex; flex-direction: column; gap: 12px; font-size: 16px; color: rgba(255,255,255,0.72);">
+          <a href="mailto:info@permedis.com" style="color: #FFFFFF;">info@permedis.com</a>
+          <span>Avenija Dubrovnik 15<br>10000 Zagreb</span>
+          <span>Stjepan Vranjković<br>Founder &amp; CEO</span>
+        </div>
+      </div>
+      <div style="grid-column: 1 / -1; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.12); display: flex; flex-direction: column; gap: 16px;">
+        <img loading="lazy" decoding="async" src="../../assets/img/zicer-logo.svg" alt="ZICER" width="210" height="66" style="display: block; width: 210px; height: auto; filter: brightness(0) invert(1);">
+        <span style="max-width: 40ch; font-size: 14px; line-height: 1.6; color: rgba(255,255,255,0.56);">Member of the ZICER accelerator.</span>
+      </div>
+      <div style="grid-column: 1 / -1; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.12); display: flex; flex-direction: column; gap: 16px; font-size: 14px; color: rgba(255,255,255,0.56);">
+        <span>PERMEDIS d.o.o., Avenija Dubrovnik 15, 10000 Zagreb · OIB 33958600636 · © 2026</span>
+        <span style="display: flex; gap: 24px;">
+          <a href="#" style="color: rgba(255,255,255,0.56);">Privacy</a>
+          <a href="#" style="color: rgba(255,255,255,0.56);">Terms</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+</div>
+<script>
+(function(){
+  var SEL='h1,h2,h3,h4,p,li,figure,blockquote,img,details';
+  var SCOPED=SEL.split(',').map(function(s){return 'section '+s;}).join(',');
+  function check(){var vh=window.innerHeight||document.documentElement.clientHeight;
+    document.querySelectorAll('.reveal:not(.in)').forEach(function(el){var r=el.getBoundingClientRect();if(r.top<vh*0.92&&r.bottom>0)el.classList.add('in');});}
+  var gid=0;
+  function tag(){[].slice.call(document.querySelectorAll(SCOPED)).forEach(function(el){
+    if(el.hasAttribute('data-rev'))return;var anc=el.parentElement&&el.parentElement.closest(SEL);if(anc)return;
+    el.setAttribute('data-rev','1');el.classList.add('reveal');
+    var p=el.parentElement;if(p){if(p.__gid==null){p.__gid=++gid;p.__gc=0;}var i=p.__gc++;el.style.transitionDelay=Math.min(i*70,420)+'ms';}});check();}
+  function start(){tag();new MutationObserver(tag).observe(document.body,{childList:true,subtree:true});
+    document.addEventListener('scroll',check,true);window.addEventListener('resize',check);
+    var n=0,iv=setInterval(function(){check();if(++n>20)clearInterval(iv);},150);}
+  document.addEventListener('click',function(e){var t=e.target;var btn=t.closest&&t.closest('.hb');
+    if(btn){e.stopPropagation();var hh=btn.closest('header');if(hh){var o=hh.classList.toggle('nav-open');btn.setAttribute('aria-expanded',o?'true':'false');}return;}
+    var link=t.closest&&t.closest('.menu-inner a');if(link){var lh=link.closest('header');if(lh)lh.classList.remove('nav-open');return;}
+    var op=document.querySelector('header.nav-open');if(op&&!op.contains(t))op.classList.remove('nav-open');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){var oe=document.querySelector('header.nav-open');if(oe){oe.classList.remove('nav-open');var b=oe.querySelector('.hb');if(b)b.setAttribute('aria-expanded','false');}}});
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+})();
+</script>
+<script type="module">
+function parseBinarySTL(THREE,buffer){var dv=new DataView(buffer);var tri=dv.getUint32(80,true);var positions=new Float32Array(tri*9);var off=84;for(var i=0;i<tri;i++){off+=12;for(var v=0;v<3;v++){positions[i*9+v*3]=dv.getFloat32(off,true);off+=4;positions[i*9+v*3+1]=dv.getFloat32(off,true);off+=4;positions[i*9+v*3+2]=dv.getFloat32(off,true);off+=4;}off+=2;}var g=new THREE.BufferGeometry();g.setAttribute("position",new THREE.BufferAttribute(positions,3));g.computeVertexNormals();return g;}
+(async()=>{var stage=document.getElementById("pesar-stage");if(!stage)return;try{var r=await stage.ready;var THREE=r.THREE;var resp=await fetch("../../assets/models/cubic-pesar.stl");var buf=await resp.arrayBuffer();var geom=parseBinarySTL(THREE,buf);geom.center();var mat=new THREE.MeshStandardMaterial({color:0xd7dbde,roughness:0.55,metalness:0.2});var mesh=new THREE.Mesh(geom,mat);var group=new THREE.Group();group.add(mesh);group.rotation.x=-Math.PI/2;stage.setObject(group);}catch(e){console.error("STL load failed",e);}})();
+</script>
+</body>
+</html>
