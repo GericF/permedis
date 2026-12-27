@@ -146,9 +146,9 @@ function body(blocks) {
 }
 
 /* ---------- uređivanje HTML-a ---------- */
-const setMeta = (html, sel, attr, value) => html.replace(new RegExp(`(<${sel}[^>]*?${attr}=")[^"]*(")`), `$1${esc(value)}$2`)
+const setMeta = (html, sel, attr, value) => html.replace(new RegExp(`(<${sel}[^>]*?${attr}=")[^"]*(")`), (_, a, b) => a + esc(value) + b)
 function setHead(html, {title, desc, url, image, type, alternates}) {
-  html = html.replace(/<title>[^<]*<\/title>/, `<title>${esc(title)}</title>`)
+  html = html.replace(/<title>[^<]*<\/title>/, () => `<title>${esc(title)}</title>`)
   html = setMeta(html, 'meta name="description"', 'content', desc)
   html = setMeta(html, 'link rel="canonical"', 'href', url)
   html = setMeta(html, 'meta property="og:type"', 'content', type)
@@ -163,14 +163,14 @@ function setHead(html, {title, desc, url, image, type, alternates}) {
   }
   html = html.replace(/<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n?/g, '')
   const alt = Object.entries(alternates).map(([l, u]) => `<link rel="alternate" hreflang="${l}" href="${esc(u)}">`).join('\n')
-  return html.replace(/(<link rel="canonical"[^>]*>)/, `$1\n${alt}`)
+  return html.replace(/(<link rel="canonical"[^>]*>)/, m => `${m}\n${alt}`)
 }
 /* relativne putanje za jednu razinu dublje */
 const deeper = html => html.replace(/\b(href|src)="(?!https?:|mailto:|tel:|#|\/|data:|javascript:)([^"]*)"/g, '$1="../$2"')
 const setLangLinks = (html, hr, en) => html
   .replace(/href="[^"]*"( data-lang="hr")/, `href="${hr}"$1`)
   .replace(/href="[^"]*"( data-lang="en")/, `href="${en}"$1`)
-const fillDiv = (html, attr, inner) => html.replace(new RegExp(`(<div ${attr}[^>]*>)[\\s\\S]*?(</div>)`), `$1${inner}$2`)
+const fillDiv = (html, attr, inner) => html.replace(new RegExp(`(<div ${attr}[^>]*>)[\\s\\S]*?(</div>)`), (_, a, b) => a + inner + b)
 
 /* ---------- stranice ---------- */
 function listPage(posts, en) {
@@ -202,7 +202,7 @@ function articlePage(p, posts, en) {
     datePublished: p.publishedAt, dateModified: p._updatedAt, inLanguage: en ? 'en' : 'hr',
     mainEntityOfPage: url, image: hero || undefined, author: {'@id': SITE + '/#org'}, publisher: {'@id': SITE + '/#org'}
   }
-  html = html.replace('</head>', `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>\n</head>`)
+  html = html.replace('</head>', () => `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>\n</head>`)
 
   // jezični prekidač vodi na isti članak na drugom jeziku (ako postoji)
   html = en
